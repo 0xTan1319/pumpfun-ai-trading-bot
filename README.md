@@ -1,87 +1,86 @@
 # PumpFun AI Trading Bot
 
-PumpFun is a sophisticated AI-powered trading bot designed to make data-driven decisions and automate trading strategies. It leverages machine learning algorithms to predict market movements and optimize trade execution, making it an ideal tool for algorithmic traders looking for an automated solution to capitalize on market opportunities.
+PumpFun is an AI-driven trading bot that blends machine-learning insights with automated execution. It helps systematic traders prototype, backtest, and deploy strategies with minimal manual intervention.
 
-# 💬 Contact Me
+## Contact
 
-If you have any question or something, feel free to reach out me anytime via telegram, discord or twitter.
-<br>
-#### 🌹 You're always welcome 🌹
+Questions or feedback? I’m happy to chat:
 
-WhatsApp: [@Leo](https://wa.me/447446455601) <br>
-Telegram: [@Leo](https://t.me/shinnyleo0912) <br>
+- Telegram: [@0xTan1319](https://t.me/shinny0103)
+- Discord: `0xtan1319`
+- X (Twitter): `@0xTan1319`
 
 ## Features
 
-- **AI-Powered Trading**: Utilizes advanced machine learning algorithms to analyze market data and predict trends.
-- **Customizable Strategies**: Users can configure the trading strategies to match their preferences and risk tolerance.
-- **Real-Time Market Analysis**: Continuously monitors market conditions to identify optimal trade setups.
-- **Backtesting**: Test trading strategies on historical data to evaluate their performance before going live.
-- **Automatic Trade Execution**: Trades are automatically executed based on pre-defined strategies without manual intervention.
+- **AI-powered trading**: Applies machine learning models to surface actionable market signals.
+- **Customizable strategies**: Tune risk parameters, asset universes, and execution styles.
+- **Real-time market analysis**: Monitors order books and price feeds to adapt to market shifts.
+- **Backtesting**: Validate ideas on historical data before committing capital.
+- **Automatic trade execution**: Executes orders end-to-end once your rules trigger.
 
 ## Installation
 
-To run the PumpFun AI Trading Bot locally, follow the steps below:
+Follow these steps to get PumpFun running locally.
 
 ### Prerequisites
 
-- Python 3.7 or higher
+- Python 3.7 or newer
 - Pip (Python package installer)
-- Git (to clone the repository)
+- Git
 
 ### Setup Instructions
 
-1. Clone the repository to your local machine:
+1. Clone the repository and move into the project directory.
 
-    ```bash
-    git clone https://github.com/yourusername/pumpfun-ai-trading-bot.git
-    cd pumpfun-ai-trading-bot
-    ```
+   ```bash
+   git clone https://github.com/0xTan1319/pumpfun-ai-trading-bot.git
+   cd pumpfun-ai-trading-bot
+   ```
 
-2. Install the required dependencies:
+2. Install dependencies.
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-3. Configure the bot with your trading preferences:
+3. Configure the bot.
 
-    - Set up your API keys from your trading platform (e.g., Binance, Coinbase).
-    - Edit the configuration file (`config.json` or `.env`) with the necessary information.
+   - Add API credentials for your exchange (e.g., Binance, Coinbase).
+   - Update `config.json` or your `.env` file with trading and risk parameters.
 
-4. Run the bot:
+4. Launch the bot.
 
-    ```bash
-    python main.py
-    ```
+   ```bash
+   python main.py
+   ```
 
 ## Usage
 
-Once the bot is set up, it will start analyzing the market data and executing trades automatically based on the selected strategy. You can monitor the trading process by checking the logs or using the web dashboard if applicable.
+Once configured, PumpFun ingests market data, evaluates your strategy rules, and executes trades automatically. Monitor activity through application logs, and optionally integrate with the dashboard module if you need a visual overview.
 
 ### Configuration
 
-The bot’s behavior can be configured by modifying the `config.json` file or environment variables. Common configurations include:
+Key settings you can adjust:
 
-- API keys
-- Trading pairs (e.g., BTC/USD)
-- Risk management settings (e.g., stop loss, take profit)
-- Timeframe for trading signals (e.g., 1 minute, 5 minutes)
+- API keys and secrets
+- Trading pairs (for example, `BTC/USD`)
+- Risk controls (stop loss, take profit, position sizing)
+- Signal timeframes (for example, 1-minute or 5-minute candles)
 
 ## Contributing
 
-We welcome contributions! If you'd like to contribute to the development of PumpFun, please follow these steps:
+Contributions are welcome! To propose improvements:
 
 1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-branch`).
-3. Make your changes and commit them (`git commit -am 'Add new feature'`).
-4. Push to your forked repository (`git push origin feature-branch`).
-5. Open a pull request to the main repository.
+2. Create a feature branch (`git checkout -b feature/my-improvement`).
+3. Commit your updates (`git commit -am "Add new feature"`).
+4. Push to your fork (`git push origin feature/my-improvement`).
+5. Open a pull request describing your changes.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is available under the MIT License. Refer to the `LICENSE` file for the full text.
 
 ## Disclaimer
 
-Please note that the use of this trading bot carries inherent risks due to the volatility of the market. The creators of this bot are not responsible for any financial losses incurred through the use of this software. Use at your own risk.
+Trading involves risk. The authors are not responsible for losses incurred while using this software. Evaluate strategies carefully and trade at your own discretion.
